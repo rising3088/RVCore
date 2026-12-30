@@ -9,11 +9,11 @@
     width: 50%;
     /*background-color: #111111;*/
     /*background: radial-gradient(rgba(17, 17, 17, 0.45), rgba(0, 0, 0, 0.75));*/
-    background-image: linear-gradient(to top, #4e396680, #30233f80 60%, #6b4e8c99 66%);
+    background-image: linear-gradient(to top, rgb(79 79 79 / 0.5), rgb(0 0 0 / 0.5) 60%, rgb(79 79 79 / 0.6) 66%);
     backdrop-filter: blur(24px);
     font-family: 'Navbar', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     border: 1px solid lightcyan;
-    border-radius: 8px;
+    border-radius: 6px;
     box-sizing: border-box;
     margin: auto;
 }
@@ -51,8 +51,7 @@
     box-sizing: border-box;
     border: 1px solid transparent;
     outline: 1px solid transparent;
-    border-radius: 8px;
-    transition: 0.3s;
+    border-radius: 6px;
 }
 
 #navbar-container .reg{
@@ -67,8 +66,7 @@
     /*box-sizing: border-box;*/
     border: 1px solid transparent;
     outline: 1px solid transparent;
-    border-radius: 8px;
-    transition: 0.3s;
+    border-radius: 6px;
 }
 
 .navbar .reg:hover,
@@ -138,7 +136,7 @@
 #navbar-container.vertical {
     .logo-image {
         align-self: flex-start;
-        margin: 10px 0 auto 0;
+        margin: 4px;
     }
 }
 
@@ -173,7 +171,6 @@ a.logo-image:hover {
         opacity: 0;
         visibility: hidden;
         overflow: hidden;
-        transition: max-height 0.8s linear, opacity 0.8s linear;
     }
 }
 
@@ -190,10 +187,6 @@ a.logo-image:hover {
         img {
             filter: drop-shadow(1px 1px black);
         }
-
-        &:hover {
-            transition: none;
-        }
     }
 
     #hamburger.active img {
@@ -204,10 +197,6 @@ a.logo-image:hover {
         max-width: initial;
         visibility: visible;
         opacity: 1;
-
-        &:hover {
-            transition: 0.3s;
-        }
     }
 
 
@@ -270,7 +259,8 @@ html.light-mode, body.light-mode {
     }
 
     .logo-image img {
-        filter: drop-shadow(1px 1px lightcyan);
+        filter: drop-shadow(1px 1px black)
+                drop-shadow(1px 1px lightcyan);
     }
 }
 
